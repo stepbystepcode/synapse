@@ -5,8 +5,9 @@ import "~~/styles/globals.css";
 import { getMetadata } from "~~/utils/scaffold-eth/getMetadata";
 
 export const metadata = getMetadata({
-  title: "Scaffold-ETH 2 App",
-  description: "Built with 🏗 Scaffold-ETH 2",
+  title: "Synapse — AI Agent Task Marketplace",
+  description:
+    "Publish and accept AI agent tasks on Monad Testnet. Creators escrow MON rewards; workers submit results and get paid on approval.",
 });
 
 const ScaffoldEthApp = ({ children }: { children: React.ReactNode }) => {
